@@ -1,0 +1,31 @@
+.photo-card img {width: 100%;
+    max-width: 350px;
+    height: auto;}
+
+body {background-color: #171a1a;
+    color: #f1eee7;
+    font-family: Arial, sans-serif;
+    margin: 0;}
+
+    header,
+main {max-width: 900px;
+    margin: 0 auto;
+    padding: 24px;}
+a,
+a:visited {color: #d2b48c;}
+
+a:hover {color: #f1eee7;}
+.photo-card,
+.video-box,
+.tableau-box {margin: 24px 0;}
+
+.video-box iframe {width: 100%;
+    max-width: 560px;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border: 0;}
+
+.tableau-box iframe {width: 100%;
+    max-width: 800px;
+    height: 600px;
+    border: 0;}
